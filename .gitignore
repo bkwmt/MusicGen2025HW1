@@ -1,0 +1,32 @@
+# Python / venv
+__pycache__/
+*.pyc
+.venv/
+venv*/
+
+# macOS
+.DS_Store
+
+# 資料與產物
+artist20/
+processed_data/
+features/
+*.pt
+*.npy
+*.npz
+*.log
+.__af3_tmp_*.wav
+tmp/
+cache/
+
+# 模型/權重
+*.safetensors
+*.bin
+*.ckpt
+
+# HF/私密
+*.env
+.env
+
+# 大型靜態資源（只留 llava 原始碼）
+af3_space/static/
